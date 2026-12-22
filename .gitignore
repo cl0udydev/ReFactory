@@ -1,0 +1,14 @@
+# godot
+godot_project/.godot/
+
+# c#
+**/bin/
+**/obj/
+
+# IDE
+.vscode/
+
+# other
+tools/
+*.dll
+
